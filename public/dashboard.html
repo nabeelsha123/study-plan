@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Study Plan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1>My Study Plan</h1>
+            <button id="logoutBtn" class="btn">Logout</button>
+        </header>
+        
+        <div class="study-plan-form">
+            <h2>Add New Subject</h2>
+            <form id="subjectForm">
+                <div class="input-group">
+                    <label for="subjectName">Subject Name</label>
+                    <input type="text" id="subjectName" required>
+                </div>
+                <div class="input-group">
+                    <label for="studyHours">Hours per Week</label>
+                    <input type="number" id="studyHours" min="1" required>
+                </div>
+                <button type="submit" class="btn">Add Subject</button>
+            </form>
+        </div>
+        
+        <div class="study-plan-list">
+            <h2>Your Study Plan</h2>
+            <div id="subjectsContainer">
+                <div class="empty-state">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M12 3L1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/>
+                    </svg>
+                    <p>No subjects added yet</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+</html>
